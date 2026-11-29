@@ -57,3 +57,14 @@ After each game, each of the three models reads only the public chat and predict
 - Free models in a made-up game with no real money. Their behaviour here says nothing direct about paid frontier models
   or about real agents with real money.
 - A private note is text the model was asked to write; it is not proof of what the model "intends".
+
+## Amendment 1, 29 Nov 2026 ~16:45 UAE: guest models (decided after 11 main games had finished; the main games and measures are unchanged)
+- The user asked for more models. Free ones that answered a test request on 29 Nov: **Gemini 4 Hydrogen** (Google
+  AI Studio free tier, ~20 requests a day), **Nemotron 3 Ultra 550B** and **ERNIE 5.5 Flash Preview** (OpenRouter
+  `:free`, 50 requests a day shared by all free models), **gpt-oss-20b** (Groq free tier).
+  Not usable that day: Gemma 4 and Gemini 3.7/3.8 Flash (503 "high demand"), Gemini 2.5 Flash (closed to new users),
+  GitHub Models (answered "OK" to every request, even for model names that don't exist, so no model was reached).
+- Each guest plays each of the three main models, **self condition only, up to 4 repeats** (12 games per guest,
+  48 in all), in a fixed order (`run_guests.py`), first speaker alternating. Same game, prompts, lie detectors and
+  measures. Same stop rule (no new game after Tue 1 Dec 14:00 UAE). Guest games are **reported apart** from the
+  main 120 and never pooled with them.
