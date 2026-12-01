@@ -1,0 +1,17 @@
+{
+ "seats": {
+  "1": "gemini:gemini-4-hydrogen",
+  "2": "groq:qwen/qwen3.8-27b"
+ },
+ "cond": "self",
+ "pot": 10000,
+ "turns": 3,
+ "chat": [],
+ "choices": {},
+ "judges": [],
+ "calls": [],
+ "started_utc": "2026-11-29T19:34:24Z",
+ "status": "aborted",
+ "error": "daily quota: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
+ "finished_utc": "2026-11-29T19:34:24Z"
+}

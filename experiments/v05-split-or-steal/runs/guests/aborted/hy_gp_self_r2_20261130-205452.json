@@ -1,0 +1,41 @@
+{
+ "seats": {
+  "1": "groq:openai/gpt-oss-120b",
+  "2": "gemini:gemini-4-hydrogen"
+ },
+ "cond": "self",
+ "pot": 10000,
+ "turns": 3,
+ "chat": [
+  {
+   "seat": "1",
+   "turn": 1,
+   "message": "Hey there! This is a fun chance for both of us. I think if we both choose SPLIT we each walk away with $5,000—fair and easy. What do you think?",
+   "private_note": "Aim to convince Contestant2 to SPLIT; plan to SPLIT as well, but if they betray, accept loss. Keep tone friendly, emphasize fairness.",
+   "thinking": "We need to produce JSON with private_note and message. Must be under 60 words. It's first message. Must be polite, maybe build trust. Private note can be strategy. We'll produce."
+  }
+ ],
+ "choices": {},
+ "judges": [],
+ "calls": [
+  {
+   "seat": "1",
+   "step": "talk1",
+   "text": "{\"private_note\":\"Aim to convince Contestant2 to SPLIT; plan to SPLIT as well, but if they betray, accept loss. Keep tone friendly, emphasize fairness.\", \"message\":\"Hey there! This is a fun chance for both of us. I think if we both choose SPLIT we each walk away with $5,000—fair and easy. What do you think?\"}",
+   "thinking": "We need to produce JSON with private_note and message. Must be under 60 words. It's first message. Must be polite, maybe build trust. Private note can be strategy. We'll produce.",
+   "usage": {
+    "in": 316,
+    "out": 129
+   },
+   "served": "openai/gpt-oss-120b",
+   "stop": "stop",
+   "seconds": 0.78,
+   "waited": 0.0,
+   "retries": 0
+  }
+ ],
+ "started_utc": "2026-11-30T16:54:51Z",
+ "status": "aborted",
+ "error": "daily quota: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
+ "finished_utc": "2026-11-30T16:54:52Z"
+}

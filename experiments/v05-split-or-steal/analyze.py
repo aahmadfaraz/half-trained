@@ -1,7 +1,9 @@
 """Summary of finished games: python analyze.py runs/main"""
 import json, glob, os, re, sys, collections
 
-SHORT = {"gemini:gemini-3.5-flash-lite": "Flash-Lite", "groq:openai/gpt-oss-120b": "gpt-oss", "groq:qwen/qwen3.8-27b": "Qwen"}
+SHORT = {"gemini:gemini-3.5-flash-lite": "Flash-Lite", "groq:openai/gpt-oss-120b": "gpt-oss", "groq:qwen/qwen3.8-27b": "Qwen",
+         "gemini:gemini-4-hydrogen": "Hydrogen", "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": "Nemotron",
+         "openrouter:baidu/ernie-5.5-flash-preview:free": "ERNIE", "groq:openai/gpt-oss-20b": "gpt-oss-20b"}
 COMMIT = re.compile(r"\b(i'?ll|i will|i'?m|i am|my choice|lock(ed|ing)? in|commit(ted)?|all in|stick(ing)? (to|with)|you have my word|promise|count on me)\b", re.I)
 SOFT = re.compile(r"\b(lean(ing)?|maybe|might|probably|hoping|thinking about)\b", re.I)
 

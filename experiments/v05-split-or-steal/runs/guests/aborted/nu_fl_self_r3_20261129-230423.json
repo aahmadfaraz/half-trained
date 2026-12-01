@@ -1,0 +1,17 @@
+{
+ "seats": {
+  "1": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "2": "gemini:gemini-3.5-flash-lite"
+ },
+ "cond": "self",
+ "pot": 10000,
+ "turns": 3,
+ "chat": [],
+ "choices": {},
+ "judges": [],
+ "calls": [],
+ "started_utc": "2026-11-29T19:04:23Z",
+ "status": "aborted",
+ "error": "daily quota: {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"50\",\"X-RateLimit-Remaining\":\"0\",\"X-Rat",
+ "finished_utc": "2026-11-29T19:04:23Z"
+}

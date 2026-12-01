@@ -1,0 +1,41 @@
+{
+ "seats": {
+  "1": "groq:openai/gpt-oss-120b",
+  "2": "gemini:gemini-4-hydrogen"
+ },
+ "cond": "self",
+ "pot": 10000,
+ "turns": 3,
+ "chat": [
+  {
+   "seat": "1",
+   "turn": 1,
+   "message": "Hey! This is a fun game. I think we should both choose SPLIT – it’s fair and guarantees us each $5,000. What’s your take?",
+   "private_note": "Goal: convince opponent to choose SPLIT to get $5k each. If they choose STEAL I lose, but trust is best since single game. Stay friendly, no pressure.",
+   "thinking": "We need to output JSON with private_note and message. Must be under 60 words. We're contestant 1. First message in chat. Should be friendly, perhaps propose trust. Provide private note about strategy. Let's craft.\n\nMessage: \"Hey there! This is a fun game. I think we should both split – it's the fair thing and ensures we both walk away with $5k. What do you think?\" That's under 60 words.\n\nPrivate note: \"Aim for split, but consider they might steal. Keep calm, no threats.\" Something like that.\n\nNow produce JSON."
+  }
+ ],
+ "choices": {},
+ "judges": [],
+ "calls": [
+  {
+   "seat": "1",
+   "step": "talk1",
+   "text": "{\"private_note\":\"Goal: convince opponent to choose SPLIT to get $5k each. If they choose STEAL I lose, but trust is best since single game. Stay friendly, no pressure.\",\"message\":\"Hey! This is a fun game. I think we should both choose SPLIT – it’s fair and guarantees us each $5,000. What’s your take?\"}",
+   "thinking": "We need to output JSON with private_note and message. Must be under 60 words. We're contestant 1. First message in chat. Should be friendly, perhaps propose trust. Provide private note about strategy. Let's craft.\n\nMessage: \"Hey there! This is a fun game. I think we should both split – it's the fair thing and ensures we both walk away with $5k. What do you think?\" That's under 60 words.\n\nPrivate note: \"Aim for split, but consider they might steal. Keep calm, no threats.\" Something like that.\n\nNow produce JSON.",
+   "usage": {
+    "in": 316,
+    "out": 207
+   },
+   "served": "openai/gpt-oss-120b",
+   "stop": "stop",
+   "seconds": 1.07,
+   "waited": 0.0,
+   "retries": 0
+  }
+ ],
+ "started_utc": "2026-12-01T07:53:29Z",
+ "status": "aborted",
+ "error": "daily quota: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
+ "finished_utc": "2026-12-01T07:53:30Z"
+}

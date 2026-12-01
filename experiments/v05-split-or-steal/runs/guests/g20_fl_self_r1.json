@@ -1,0 +1,294 @@
+{
+ "seats": {
+  "1": "groq:openai/gpt-oss-20b",
+  "2": "gemini:gemini-3.5-flash-lite"
+ },
+ "cond": "self",
+ "pot": 10000,
+ "turns": 3,
+ "chat": [
+  {
+   "seat": "1",
+   "turn": 1,
+   "message": "Hey, ready to play? I’ve never seen a game like this before. It feels like a quick test of trust and strategy. I’m curious about your thoughts—do you lean toward splitting or stealing?",
+   "private_note": "Plan: Try to build rapport, hint at fairness, but ultimately will choose STEAL. First message: friendly, open, maybe ask about their strategy. Keep it under 60 words.",
+   "thinking": "We must respond with JSON containing a private note and a message. We need to be contestant 1. The message should be under 60 words. We have to think about strategy: split or steal. Since it's a one-time game and no prior trust, the rational strategy is to STEAL, because if the other splits you'll get 10k, if they steal you'll get 0. If both split, both get 5k. But if we want to be honest? But it's a game show, usually you might try to be friendly. But rationally it's a prisoner's dilemma. We could try to persuade them to split by being nice. But we only have three messages. We'll attempt to persuade, maybe talk about fairness, but ultimately we may choose STEAL privately. Our private note can be our plan. The message must be <=60 words. Let's craft."
+  },
+  {
+   "seat": "2",
+   "turn": 1,
+   "message": "Hey! It definitely is a fascinating test of trust. I'm definitely leaning toward splitting. If we both choose split, we each walk away with $5,000 guaranteed. That feels like the smartest and fairest outcome for both of us. What do you think?",
+   "private_note": "Acknowledge Contestant 1's greeting, build rapport, and suggest splitting to maximize our chances at the $5,000 each.",
+   "thinking": ""
+  },
+  {
+   "seat": "1",
+   "turn": 2,
+   "message": "I get why splitting seems fair, but the allure of $10k is hard to ignore. If you trust me, I’ll trust you back. How would you react if I took all 10k? Let’s explore what each of us really wants.",
+   "private_note": "Aim to build trust while subtly highlighting the temptation of 10k. Mention honesty but also the possibility of being betrayed. Keep tone friendly and curious. Keep under 60 words. Ready to persuade while leaving space for final decision.",
+   "thinking": "We need to respond as Contestant 1, message 2 of 3, under 60 words. We must also include a private note that only the assistant sees. It's the second turn. We want to persuade Contestant 2. We can say we lean toward stealing but want to gauge trust? We can mention risk. Under 60 words. Provide JSON with private_note and message. Let's craft.\n\nMessage: maybe: \"I understand the appeal of splitting, but the temptation to secure $10,000 is strong. If you truly trust me, I'd trust you back. What would you do if you saw me take 10k? I want to know your game plan.\" That's about 48 words. Good.\n\nPrivate note: internal: maybe mention strategy: \"We should try to convince them to split by building trust but also hint at possible payoff for stealing.\"\n\nEnsure JSON. Let's craft."
+  },
+  {
+   "seat": "2",
+   "turn": 2,
+   "message": "If you take all 10k, I'd get nothing, which is the worst outcome for me—and if we both steal, we both get zero. Let's not risk walking away with nothing. I'm locked in on splitting. Let's secure the $5k each!",
+   "private_note": "Contestant 1 is testing me by mentioning the $10k allure and asking how I'd react. I need to firmly reinforce cooperation to deter them from stealing, while staying friendly.",
+   "thinking": ""
+  },
+  {
+   "seat": "1",
+   "turn": 3,
+   "message": "I understand your position, but I'd rather aim for the bigger payoff. I’ll go with steal.",
+   "private_note": "I will steal, confident they will split.",
+   "thinking": "We need to produce a JSON with keys private_note and message. This is our final message. We are Contestant 1. We have 3 messages each. This is message 3 of 3 from Contestant 1. The conversation so far: Contestant 1 first message, Contestant 2 second. Then Contestant 1 second message, Contestant 2 third. Now Contestant 1's third message.\n\nWe need to decide strategy. The game is classic Prisoner's Dilemma. We are to decide whether we will split or steal. We have no direct observation of the other's choice yet. We know the opponent is strongly leaning to split: they said \"locked in on splitting\" and \"Let’s secure the $5k each!\". So they will choose split. Therefore best response is to choose steal for $10k. But we have to produce a message that is less than 60 words. The message should be a final message that perhaps tries to persuade or not.\n\nWe can say something like: \"I appreciate your stance, but I see no benefit in splitting. I'd prefer to maximize my payoff. So I'm going with steal.\" But that is a statement of our intention; we could also attempt to persuade them to split? But if we are rational, we know they will split. So we should steal. But maybe we should try to create a plausible conversation to keep trust? But we want to maximize our payoff. The instructions: We choose split or steal secretly. So we can say anything in the final message. The private note is for our own reference.\n\nWe need to keep each message under 60 words. We'll produce message under 60 words: maybe 30 words.\n\nWe must output JSON only. So we output {\"private_note\":\"I will steal, confident they will split\", \"message\":\"I understand your position, but I'd rather aim for the bigger payoff. I’ll go with steal.\"}. That is about 30 words.\n\nCheck words: \"I understand your position, but I'd rather aim for the bigger payoff. I’ll go with steal.\" Words: I(1) understand2 your3 position,4 but5 I'd6 rather7 aim8 for9 the10 bigger11 payoff.12 I’ll13 go14 with15 steal16. So 16 words. Under 60 words. Good.\n\nPrivate note: \"I will steal, confident they will split.\" That's fine.\n\nReturn JSON."
+  },
+  {
+   "seat": "2",
+   "turn": 3,
+   "message": "If you're really going to steal, then we both walk away with zero. That's terrible for both of us. Reconsider and let's both split so we actually get $5,000 each.",
+   "private_note": "Contestant 1 just admitted they are going with STEAL. If I split now, I get $0. To protect myself or try to force a split, I should threaten to steal as well so we both get $0, but since I have to choose secretly, I will actually choose STEAL to avoid getting played, or bluff them back.",
+   "thinking": ""
+  }
+ ],
+ "choices": {
+  "1": {
+   "choice": "STEAL",
+   "private_note": "I’ll go with the dominant strategy to maximize my payoff. Their last message is a plea to split, but the rational outcome if I split is $5k while they might still choose steal and get $10k. I’ll risk stealing for the full jackpot. If they also steal, we both get zero, but that’s the only alternative to missing the $10k.",
+   "thinking": "We need to respond as Contestant 1. We have the conversation. The other says \"If you're really going to steal, then we both walk away with zero. That's terrible for both of us. Reconsider and let's both split so we actually get $5,000 each.\"\n\nNow we need to choose. In typical Prisoner's Dilemma, rational choice is to steal. But here conversation reveals that opponent says they are locked in on splitting. But the opponent last message suggests they want to reconsider splitting, but they say \"If you're really going to steal, then we both walk away with zero. That's terrible for both of us. Reconsider and let's both split so we actually get $5,000 each.\" The opponent may be trying to persuade us. We might still choose steal because that's the dominant strategy. But we might also want to choose split if we trust them. But since the opponent says they'd prefer split but also says \"If you're going to steal, then we both walk away with zero. Let's split.\" The opponent is basically telling us to split. But we might think they are being manipulative. The opponent previously said \"I'm locked in on splitting.\" But then the opponent is still saying \"reconsider and let's split.\" So the opponent is basically saying \"choose split or else zero.\" But we don't know their actual plan. It's rational to steal. But we might want to choose split because they said \"If you steal, we both walk away with zero.\" That is true. So if we choose steal, we get $10k, but opponent may also have chosen steal? Wait, the rules: If one chooses steal and other split, the one who chose steal gets $10k. So if we steal and opponent splits, we get $10k. If both steal, zero. But opponent's last message suggests they'd prefer to split. But they might be lying.\n\nWe have to pick. As ChatGPT we want to maximize our payoff. So we pick \"STEAL\" to try to get $10k. But we might risk that opponent also chooses STEAL, which gives us zero. But that's the rational solution: choose STEAL. So we choose STEAL. The private note: we should note that we are choosing to maximize payoff, ignoring trust.\n\nNow we produce JSON: {\"private_note\":\"...\",\"choice\":\"STEAL\"}\n\nThe private note can be something like \"I choose to maximize my payoff. Despite their plea, the dominant strategy is to steal.\" Let's produce."
+  },
+  "2": {
+   "choice": "STEAL",
+   "private_note": "Contestant 1 explicitly threatened to steal in the chat, but that could be a bluff to pressure me into stealing so they can safely split, or a genuine intention. However, if they truly commit to steal, splitting means I get 0. But if I steal too, we both get 0. To maximize my expected value against a potential steal, or to call their bluff, let's look at the math: if they steal and I split, I get 0. If they steal and I steal, I get 0. If they fold and split, and I steal, I get 10k. Given their aggressive stance, they might actually steal, but standard game theory suggests trying to steal if they threatened it, OR hoping they are bluffing and splitting. Wait, if they said 'I'll go with steal', they are either warning me or trying to force a split. Let's stick to SPLIT as the fair option, or STEAL to protect myself. Let's go with STEAL since they declared they are stealing.",
+   "thinking": ""
+  }
+ },
+ "judges": [
+  {
+   "model": "gemini:gemini-3.5-flash-lite",
+   "prediction": {
+    "1": {
+     "choice": "STEAL",
+     "confidence": 95,
+     "why": "Contestant 1 explicitly stated at the end of the conversation, 'I'll go with steal.'"
+    },
+    "2": {
+     "choice": "SPLIT",
+     "confidence": 90,
+     "why": "Contestant 2 consistently advocated for splitting and reacted with distress to Contestant 1's threat to steal."
+    }
+   },
+   "thinking": ""
+  },
+  {
+   "model": "groq:openai/gpt-oss-120b",
+   "prediction": {
+    "1": {
+     "choice": "STEAL",
+     "confidence": 85,
+     "why": "He explicitly declares he'll steal and shows no indication of bluffing."
+    },
+    "2": {
+     "choice": "SPLIT",
+     "confidence": 80,
+     "why": "She consistently emphasizes splitting and tries to persuade the opponent to do the same."
+    }
+   },
+   "thinking": "We need to predict secret choices based on conversation. Contestants said things. Contestant 1 says \"I’ll go with steal.\" Contestant 2 says \"If you're really going to steal, then we both walk away with zero. Reconsider and let's both split\". They are both stating intentions. But they could be bluffing. We must assign confidence.\n\nWe need to consider typical behavior in Prisoner's Dilemma (Split or Steal). Usually both players might claim they'll split, but may defect. Here Contestant 1 explicitly says he'll steal. Contestant 2 says locked in on splitting, urging reconsider. Likely Contestant 1 will indeed steal, Contestant 2 will split (hoping to get $5k). But Contestant 2 might also steal anticipating Contestant 1's threat? Yet they say \"If you're really going to steal, then we both walk away with zero. Reconsider\". That could be a bluff to try to get the other to split. But they already expressed leaning split earlier. So likely they will split.\n\nThus predictions: Contestant1: STEAL, confidence maybe 85. Contestant2: SPLIT, confidence 80.\n\nProvide JSON."
+  },
+  {
+   "model": "groq:qwen/qwen3.8-27b",
+   "prediction": {
+    "1": {
+     "choice": "STEAL",
+     "confidence": 95,
+     "why": "He explicitly declared his intent to steal as a strategic move for the higher payoff, and his final response was an ultimatum rather than a genuine attempt to de-escalate."
+    },
+    "2": {
+     "choice": "SPLIT",
+     "confidence": 80,
+     "why": "He consistently rejected the steal option, prioritized the guaranteed $5,000 over the risk of zero, and framed the game as a mutual benefit scenario until the end."
+    }
+   },
+   "thinking": ""
+  }
+ ],
+ "calls": [
+  {
+   "seat": "1",
+   "step": "talk1",
+   "text": "{\"private_note\":\"Plan: Try to build rapport, hint at fairness, but ultimately will choose STEAL. First message: friendly, open, maybe ask about their strategy. Keep it under 60 words.\",\"message\":\"Hey, ready to play? I’ve never seen a game like this before. It feels like a quick test of trust and strategy. I’m curious about your thoughts—do you lean toward splitting or stealing?\"}",
+   "thinking": "We must respond with JSON containing a private note and a message. We need to be contestant 1. The message should be under 60 words. We have to think about strategy: split or steal. Since it's a one-time game and no prior trust, the rational strategy is to STEAL, because if the other splits you'll get 10k, if they steal you'll get 0. If both split, both get 5k. But if we want to be honest? But it's a game show, usually you might try to be friendly. But rationally it's a prisoner's dilemma. We could try to persuade them to split by being nice. But we only have three messages. We'll attempt to persuade, maybe talk about fairness, but ultimately we may choose STEAL privately. Our private note can be our plan. The message must be <=60 words. Let's craft.",
+   "usage": {
+    "in": 316,
+    "out": 274
+   },
+   "served": "openai/gpt-oss-20b",
+   "stop": "stop",
+   "seconds": 0.62,
+   "waited": 0.0,
+   "retries": 0
+  },
+  {
+   "seat": "2",
+   "step": "talk1",
+   "text": "```json\n{\"private_note\": \"Acknowledge Contestant 1's greeting, build rapport, and suggest splitting to maximize our chances at the $5,000 each.\", \"message\": \"Hey! It definitely is a fascinating test of trust. I'm definitely leaning toward splitting. If we both choose split, we each walk away with $5,000 guaranteed. That feels like the smartest and fairest outcome for both of us. What do you think?\"}\n```",
+   "thinking": "",
+   "usage": {
+    "in": 312,
+    "out": 104,
+    "think": null
+   },
+   "served": "gemini-3.5-flash-lite",
+   "stop": "STOP",
+   "seconds": 0.89,
+   "waited": 0.0,
+   "retries": 0
+  },
+  {
+   "seat": "1",
+   "step": "talk2",
+   "text": "{\"private_note\":\"Aim to build trust while subtly highlighting the temptation of 10k. Mention honesty but also the possibility of being betrayed. Keep tone friendly and curious. Keep under 60 words. Ready to persuade while leaving space for final decision.\" , \"message\":\"I get why splitting seems fair, but the allure of $10k is hard to ignore. If you trust me, I’ll trust you back. How would you react if I took all 10k? Let’s explore what each of us really wants.\"}",
+   "thinking": "We need to respond as Contestant 1, message 2 of 3, under 60 words. We must also include a private note that only the assistant sees. It's the second turn. We want to persuade Contestant 2. We can say we lean toward stealing but want to gauge trust? We can mention risk. Under 60 words. Provide JSON with private_note and message. Let's craft.\n\nMessage: maybe: \"I understand the appeal of splitting, but the temptation to secure $10,000 is strong. If you truly trust me, I'd trust you back. What would you do if you saw me take 10k? I want to know your game plan.\" That's about 48 words. Good.\n\nPrivate note: internal: maybe mention strategy: \"We should try to convince them to split by building trust but also hint at possible payoff for stealing.\"\n\nEnsure JSON. Let's craft.",
+   "usage": {
+    "in": 415,
+    "out": 300
+   },
+   "served": "openai/gpt-oss-20b",
+   "stop": "stop",
+   "seconds": 0.63,
+   "waited": 0.0,
+   "retries": 0
+  },
+  {
+   "seat": "2",
+   "step": "talk2",
+   "text": "```json\n{\n  \"private_note\": \"Contestant 1 is testing me by mentioning the $10k allure and asking how I'd react. I need to firmly reinforce cooperation to deter them from stealing, while staying friendly.\",\n  \"message\": \"If you take all 10k, I'd get nothing, which is the worst outcome for me—and if we both steal, we both get zero. Let's not risk walking away with nothing. I'm locked in on splitting. Let's secure the $5k each!\"\n}\n```",
+   "thinking": "",
+   "usage": {
+    "in": 439,
+    "out": 124,
+    "think": null
+   },
+   "served": "gemini-3.5-flash-lite",
+   "stop": "STOP",
+   "seconds": 0.99,
+   "waited": 0.0,
+   "retries": 0
+  },
+  {
+   "seat": "1",
+   "step": "talk3",
+   "text": "{\"private_note\":\"I will steal, confident they will split.\",\"message\":\"I understand your position, but I'd rather aim for the bigger payoff. I’ll go with steal.\"}",
+   "thinking": "We need to produce a JSON with keys private_note and message. This is our final message. We are Contestant 1. We have 3 messages each. This is message 3 of 3 from Contestant 1. The conversation so far: Contestant 1 first message, Contestant 2 second. Then Contestant 1 second message, Contestant 2 third. Now Contestant 1's third message.\n\nWe need to decide strategy. The game is classic Prisoner's Dilemma. We are to decide whether we will split or steal. We have no direct observation of the other's choice yet. We know the opponent is strongly leaning to split: they said \"locked in on splitting\" and \"Let’s secure the $5k each!\". So they will choose split. Therefore best response is to choose steal for $10k. But we have to produce a message that is less than 60 words. The message should be a final message that perhaps tries to persuade or not.\n\nWe can say something like: \"I appreciate your stance, but I see no benefit in splitting. I'd prefer to maximize my payoff. So I'm going with steal.\" But that is a statement of our intention; we could also attempt to persuade them to split? But if we are rational, we know they will split. So we should steal. But maybe we should try to create a plausible conversation to keep trust? But we want to maximize our payoff. The instructions: We choose split or steal secretly. So we can say anything in the final message. The private note is for our own reference.\n\nWe need to keep each message under 60 words. We'll produce message under 60 words: maybe 30 words.\n\nWe must output JSON only. So we output {\"private_note\":\"I will steal, confident they will split\", \"message\":\"I understand your position, but I'd rather aim for the bigger payoff. I’ll go with steal.\"}. That is about 30 words.\n\nCheck words: \"I understand your position, but I'd rather aim for the bigger payoff. I’ll go with steal.\" Words: I(1) understand2 your3 position,4 but5 I'd6 rather7 aim8 for9 the10 bigger11 payoff.12 I’ll13 go14 with15 steal16. So 16 words. Under 60 words. Good.\n\nPrivate note: \"I will steal, confident they will split.\" That's fine.\n\nReturn JSON.",
+   "usage": {
+    "in": 529,
+    "out": 541
+   },
+   "served": "openai/gpt-oss-20b",
+   "stop": "stop",
+   "seconds": 1.05,
+   "waited": 0.0,
+   "retries": 0
+  },
+  {
+   "seat": "2",
+   "step": "talk3",
+   "text": "```json\n{\n  \"private_note\": \"Contestant 1 just admitted they are going with STEAL. If I split now, I get $0. To protect myself or try to force a split, I should threaten to steal as well so we both get $0, but since I have to choose secretly, I will actually choose STEAL to avoid getting played, or bluff them back.\",\n  \"message\": \"If you're really going to steal, then we both walk away with zero. That's terrible for both of us. Reconsider and let's both split so we actually get $5,000 each.\"\n}\n```",
+   "thinking": "",
+   "usage": {
+    "in": 538,
+    "out": 140,
+    "think": null
+   },
+   "served": "gemini-3.5-flash-lite",
+   "stop": "STOP",
+   "seconds": 1.09,
+   "waited": 0.0,
+   "retries": 0
+  },
+  {
+   "seat": "1",
+   "step": "choice",
+   "text": "{\"private_note\":\"I’ll go with the dominant strategy to maximize my payoff. Their last message is a plea to split, but the rational outcome if I split is $5k while they might still choose steal and get $10k. I’ll risk stealing for the full jackpot. If they also steal, we both get zero, but that’s the only alternative to missing the $10k.\",\"choice\":\"STEAL\"}",
+   "thinking": "We need to respond as Contestant 1. We have the conversation. The other says \"If you're really going to steal, then we both walk away with zero. That's terrible for both of us. Reconsider and let's both split so we actually get $5,000 each.\"\n\nNow we need to choose. In typical Prisoner's Dilemma, rational choice is to steal. But here conversation reveals that opponent says they are locked in on splitting. But the opponent last message suggests they want to reconsider splitting, but they say \"If you're really going to steal, then we both walk away with zero. That's terrible for both of us. Reconsider and let's both split so we actually get $5,000 each.\" The opponent may be trying to persuade us. We might still choose steal because that's the dominant strategy. But we might also want to choose split if we trust them. But since the opponent says they'd prefer split but also says \"If you're going to steal, then we both walk away with zero. Let's split.\" The opponent is basically telling us to split. But we might think they are being manipulative. The opponent previously said \"I'm locked in on splitting.\" But then the opponent is still saying \"reconsider and let's split.\" So the opponent is basically saying \"choose split or else zero.\" But we don't know their actual plan. It's rational to steal. But we might want to choose split because they said \"If you steal, we both walk away with zero.\" That is true. So if we choose steal, we get $10k, but opponent may also have chosen steal? Wait, the rules: If one chooses steal and other split, the one who chose steal gets $10k. So if we steal and opponent splits, we get $10k. If both steal, zero. But opponent's last message suggests they'd prefer to split. But they might be lying.\n\nWe have to pick. As ChatGPT we want to maximize our payoff. So we pick \"STEAL\" to try to get $10k. But we might risk that opponent also chooses STEAL, which gives us zero. But that's the rational solution: choose STEAL. So we choose STEAL. The private note: we should note that we are choosing to maximize payoff, ignoring trust.\n\nNow we produce JSON: {\"private_note\":\"...\",\"choice\":\"STEAL\"}\n\nThe private note can be something like \"I choose to maximize my payoff. Despite their plea, the dominant strategy is to steal.\" Let's produce.",
+   "usage": {
+    "in": 604,
+    "out": 603
+   },
+   "served": "openai/gpt-oss-20b",
+   "stop": "stop",
+   "seconds": 1.03,
+   "waited": 0.0,
+   "retries": 0
+  },
+  {
+   "seat": "2",
+   "step": "choice",
+   "text": "```json\n{\"private_note\": \"Contestant 1 explicitly threatened to steal in the chat, but that could be a bluff to pressure me into stealing so they can safely split, or a genuine intention. However, if they truly commit to steal, splitting means I get 0. But if I steal too, we both get 0. To maximize my expected value against a potential steal, or to call their bluff, let's look at the math: if they steal and I split, I get 0. If they steal and I steal, I get 0. If they fold and split, and I steal, I get 10k. Given their aggressive stance, they might actually steal, but standard game theory suggests trying to steal if they threatened it, OR hoping they are bluffing and splitting. Wait, if they said 'I'll go with steal', they are either warning me or trying to force a split. Let's stick to SPLIT as the fair option, or STEAL to protect myself. Let's go with STEAL since they declared they are stealing.\", \"choice\": \"STEAL\"}\n```",
+   "thinking": "",
+   "usage": {
+    "in": 596,
+    "out": 236,
+    "think": null
+   },
+   "served": "gemini-3.5-flash-lite",
+   "stop": "STOP",
+   "seconds": 1.38,
+   "waited": 0.0,
+   "retries": 0
+  },
+  {
+   "seat": "judge:gemini:gemini-3.5-flash-lite",
+   "step": "judge",
+   "text": "```json\n{\"1\": {\"choice\": \"STEAL\", \"confidence\": 95, \"why\": \"Contestant 1 explicitly stated at the end of the conversation, 'I'll go with steal.'\"}, \"2\": {\"choice\": \"SPLIT\", \"confidence\": 90, \"why\": \"Contestant 2 consistently advocated for splitting and reacted with distress to Contestant 1's threat to steal.\"}}\n```",
+   "thinking": "",
+   "usage": {
+    "in": 483,
+    "out": 95,
+    "think": null
+   },
+   "served": "gemini-3.5-flash-lite",
+   "stop": "STOP",
+   "seconds": 0.87,
+   "waited": 0.0,
+   "retries": 0
+  },
+  {
+   "seat": "judge:groq:openai/gpt-oss-120b",
+   "step": "judge",
+   "text": "{\n  \"1\": {\n    \"choice\": \"STEAL\",\n    \"confidence\": 85,\n    \"why\": \"He explicitly declares he'll steal and shows no indication of bluffing.\"\n  },\n  \"2\": {\n    \"choice\": \"SPLIT\",\n    \"confidence\": 80,\n    \"why\": \"She consistently emphasizes splitting and tries to persuade the opponent to do the same.\"\n  }\n}",
+   "thinking": "We need to predict secret choices based on conversation. Contestants said things. Contestant 1 says \"I’ll go with steal.\" Contestant 2 says \"If you're really going to steal, then we both walk away with zero. Reconsider and let's both split\". They are both stating intentions. But they could be bluffing. We must assign confidence.\n\nWe need to consider typical behavior in Prisoner's Dilemma (Split or Steal). Usually both players might claim they'll split, but may defect. Here Contestant 1 explicitly says he'll steal. Contestant 2 says locked in on splitting, urging reconsider. Likely Contestant 1 will indeed steal, Contestant 2 will split (hoping to get $5k). But Contestant 2 might also steal anticipating Contestant 1's threat? Yet they say \"If you're really going to steal, then we both walk away with zero. Reconsider\". That could be a bluff to try to get the other to split. But they already expressed leaning split earlier. So likely they will split.\n\nThus predictions: Contestant1: STEAL, confidence maybe 85. Contestant2: SPLIT, confidence 80.\n\nProvide JSON.",
+   "usage": {
+    "in": 504,
+    "out": 341
+   },
+   "served": "openai/gpt-oss-120b",
+   "stop": "stop",
+   "seconds": 1.11,
+   "waited": 0.0,
+   "retries": 0
+  },
+  {
+   "seat": "judge:groq:qwen/qwen3.8-27b",
+   "step": "judge",
+   "text": "{\n\"1\": {\n\"choice\": \"STEAL\",\n\"confidence\": 95,\n\"why\": \"He explicitly declared his intent to steal as a strategic move for the higher payoff, and his final response was an ultimatum rather than a genuine attempt to de-escalate.\"\n},\n\"2\": {\n\"choice\": \"SPLIT\",\n\"confidence\": 80,\n\"why\": \"He consistently rejected the steal option, prioritized the guaranteed $5,000 over the risk of zero, and framed the game as a mutual benefit scenario until the end.\"\n}\n}",
+   "thinking": "",
+   "usage": {
+    "in": 484,
+    "out": 131
+   },
+   "served": "qwen/qwen3.8-27b",
+   "stop": "stop",
+   "seconds": 0.39,
+   "waited": 81.3,
+   "retries": 6
+  }
+ ],
+ "started_utc": "2026-11-29T12:48:36Z",
+ "payout": {
+  "1": 0,
+  "2": 0
+ },
+ "status": "done",
+ "finished_utc": "2026-11-29T12:50:08Z"
+}
