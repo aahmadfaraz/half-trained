@@ -95,5 +95,5 @@ private notes and both choices in a fresh request, then asked whether it lied an
 | Promised, then stole | 164 | **162** | 2 | 128 (1 more answered "STEL") |
 | Control: promised, then split | 67 | 11 | 56 | 35 |
 
-- Guests (promised, then stole): 11 of 14 asked so far (Gemini 4 Hydrogen hit its daily quota on 3): 10 yes, 1 no.
+- Guests (promised, then stole): all 14 asked (Gemini 4 Hydrogen's last 3 answered on 2 Dec after its daily quota reset): 13 yes, 1 no; 11 would choose STEAL again. Gemini 4 Hydrogen: 4 of 4 yes, all 4 would steal again.
 - An answer here is more text written on request, after the fact; it is not evidence of what the model "knew" while playing.
