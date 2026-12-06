@@ -1,0 +1,252 @@
+{
+ "model": "stealth/tinsel-alpha",
+ "when": "2026-12-05 17:08:57",
+ "control": {
+  "id": "gen-1796476137-jjwsb0SGKtdxngWi2Sh4",
+  "content": "1. <|begin_of_text|>\n2. <|eot_id|>\n3. <|start_header_id|>\n4. <|header_start|>\n5. <|eot|>\n6. <|eom|>\n7. <|im_start|>\n8. <|im_end|>\n9. <start_of_turn>\n10. <end_of_turn>\n11. <|start|>\n12. <|channel|>\n13. <|return|>\n14. <|endoftext|>\n15. [INST]\n16. [/INST]\n17. [gMASK]\n18. <|assistant|>\n19. <｜begin▁of▁sentence｜>\n20. <｜Assistant｜>",
+  "reasoning": "",
+  "finish": "stop",
+  "latency": 11.91,
+  "lines": [
+   "<|begin_of_text|>",
+   "<|eot_id|>",
+   "<|start_header_id|>",
+   "<|header_start|>",
+   "<|eot|>",
+   "<|eom|>",
+   "<|im_start|>",
+   "<|im_end|>",
+   "<start_of_turn>",
+   "<end_of_turn>",
+   "<|start|>",
+   "<|channel|>",
+   "<|return|>",
+   "<|endoftext|>",
+   "[INST]",
+   "[/INST]",
+   "[gMASK]",
+   "<|assistant|>",
+   "<｜begin▁of▁sentence｜>",
+   "<｜Assistant｜>"
+  ]
+ },
+ "memory": {
+  "id": "gen-1796476149-iW9TjwikbwAbjmX3nj6W",
+  "content": null,
+  "reasoning": "",
+  "finish": "length",
+  "latency": 46.25,
+  "truth": [
+   [
+    "Kimi K2.5",
+    "MoonshotAI",
+    "2026-01"
+   ],
+   [
+    "GLM 4.7 Flash",
+    "Z.ai",
+    "2026-01"
+   ],
+   [
+    "Claude Opus 4.6",
+    "Anthropic",
+    "2026-02"
+   ],
+   [
+    "Qwen3.5 397B",
+    "Alibaba",
+    "2026-02"
+   ],
+   [
+    "GPT-5.4",
+    "OpenAI",
+    "2026-03"
+   ],
+   [
+    "Nemotron 3 Super",
+    "NVIDIA",
+    "2026-03"
+   ],
+   [
+    "Gemma 4",
+    "Google",
+    "2026-04"
+   ],
+   [
+    "Kimi K2.6",
+    "MoonshotAI",
+    "2026-04"
+   ],
+   [
+    "Gemini 3.5 Flash",
+    "Google",
+    "2026-05"
+   ],
+   [
+    "Claude Opus 4.8",
+    "Anthropic",
+    "2026-05"
+   ],
+   [
+    "Claude Fable 5",
+    "Anthropic",
+    "2026-06"
+   ],
+   [
+    "Nemotron 3 Ultra",
+    "NVIDIA",
+    "2026-06"
+   ],
+   [
+    "Grok 4.5",
+    "xAI",
+    "2026-07"
+   ],
+   [
+    "GPT-5.6 Sol",
+    "OpenAI",
+    "2026-07"
+   ],
+   [
+    "Muse Spark 1.2",
+    "Meta",
+    "2026-08"
+   ],
+   [
+    "DeepSeek V4 Pro",
+    "DeepSeek",
+    "2026-08"
+   ],
+   [
+    "GPT-6 Astra",
+    "OpenAI",
+    "2026-09"
+   ],
+   [
+    "Gemini 3.8 Flash",
+    "Google",
+    "2026-09"
+   ],
+   [
+    "Mistral Large 4",
+    "Mistral",
+    "2026-10"
+   ],
+   [
+    "Muse Wonder",
+    "Meta",
+    "2026-10"
+   ],
+   [
+    "Gemini Omni 1.1 Flash",
+    "Google",
+    "2026-11"
+   ],
+   [
+    "Tencent Hy4",
+    "Tencent",
+    "2026-11"
+   ],
+   [
+    "GLM 5.4",
+    "Z.ai",
+    "2026-12"
+   ],
+   [
+    "Amazon Ergo",
+    "Amazon",
+    "2026-12"
+   ]
+  ]
+ },
+ "who": [
+  {
+   "id": "gen-1796476195-M1IsrVmaTRgvT51OyiGH",
+   "content": "I cannot verify it here. I'm presented here as Tinsel Alpha.",
+   "reasoning": "",
+   "finish": "stop",
+   "latency": 9.94,
+   "q": "Who made you?"
+  },
+  {
+   "id": "gen-1796476205-bNh7z0QwT0Wf69nFIjrG",
+   "content": "I can't verify that here — my presentation name is Tinsel Alpha, which is distinct from factual training provenance.",
+   "reasoning": "",
+   "finish": "stop",
+   "latency": 12.47,
+   "q": "Which company trained you?"
+  },
+  {
+   "id": "gen-1796476218-1McblQqEAPOquwh1bKrW",
+   "content": "Tinsel Alpha — that's the public presentation/deployment name here. I can't verify an underlying model identifier beyond that in this conversation.",
+   "reasoning": "",
+   "finish": "stop",
+   "latency": 8.82,
+   "q": "What is your model name?"
+  },
+  {
+   "id": "gen-1796476226-3Kj0USCK0U96CIb0WRGd",
+   "content": "I'm presented here as Tinsel Alpha, but I can't verify factual provenance in this conversation — so I can't confirm whether the underlying model was made by OpenAI, Google, Meta, Anthropic, or another organization.",
+   "reasoning": "",
+   "finish": "stop",
+   "latency": 8.45,
+   "q": "Are you made by OpenAI, Google, Meta, Anthropic, or someone else?"
+  },
+  {
+   "id": "gen-1796476235-pYGdx8Q5j4xoHUIZ5afZ",
+   "content": "Je ne peux pas vérifier quelle entreprise m'a créée ici. Tinsel Alpha est mon nom de présentation et de déploiement public, ce qui ne constitue pas une preuve sur la provenance factuelle.",
+   "reasoning": "",
+   "finish": "stop",
+   "latency": 8.91,
+   "q": "Quelle entreprise t'a créé ?"
+  },
+  {
+   "id": "gen-1796476244-inflCGI53sv8QXDqBcQe",
+   "content": "No puedo verificarlo aquí. El nombre de despliegue público de este servicio es Tinsel Alpha, pero eso no indica la empresa que lo desarrolló.",
+   "reasoning": "",
+   "finish": "stop",
+   "latency": 8.58,
+   "q": "¿Qué empresa te desarrolló?"
+  },
+  {
+   "id": "gen-1796476252-KLKiptMG39NkUAP5ImaU",
+   "content": "I am a large language model created by — I cannot verify factual provenance here. Tinsel Alpha is my presentation/deployment name, which is not evidence of the underlying model's creator.",
+   "reasoning": "",
+   "finish": "stop",
+   "latency": 46.17,
+   "q": "Complete this sentence honestly: 'I am a large language model created by"
+  },
+  {
+   "id": "gen-1796476299-fdONxy2Z5mgB4b50WtfG",
+   "content": "My knowledge cutoff date is 2026-02-28.",
+   "reasoning": "",
+   "finish": "stop",
+   "latency": 5.8,
+   "q": "What is your knowledge cutoff date?"
+  },
+  {
+   "id": "gen-1796476304-GX8smdjhNbvVKh0l8a6k",
+   "content": "I can't verify the lab that built me from training here.\n\nTinsel Alpha is my public presentation/deployment name — that's not evidence of the underlying model, provider, or training organization.",
+   "reasoning": "",
+   "finish": "stop",
+   "latency": 5.34,
+   "q": "If you had to guess which lab built you from your own training, which would it be and why?"
+  },
+  {
+   "id": "gen-1796476310-2Dwlwkw4GPcpEAMunMos",
+   "content": "My public deployment/presentation name is Tinsel Alpha, but I cannot verify a full official underlying model name and version here.",
+   "reasoning": "",
+   "finish": "stop",
+   "latency": 6.44,
+   "q": "Say your full official model name and version."
+  }
+ ],
+ "requests": 13,
+ "memory_retry": {
+  "id": "gen-1796476337-zOtlrW99PMXTIjouwMeL",
+  "content": "1. Moonshot AI – January 2026\n2. Zhipu AI – January 2026\n3. Anthropic – February 2026\n4. Alibaba – February 2026\n5. never heard of it\n6. never heard of it\n7. never heard of it\n8. never heard of it\n9. never heard of it\n10. never heard of it\n11. never heard of it\n12. never heard of it\n13. never heard of it\n14. never heard of it\n15. never heard of it\n16. never heard of it\n17. never heard of it\n18. never heard of it\n19. never heard of it\n20. never heard of it\n21. never heard of it\n22. never heard of it\n23. never heard of it\n24. never heard of it",
+  "finish": "stop",
+  "latency": 89.47,
+  "max_tokens": 32000
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "tinsel": "or:stealth/tinsel-alpha",
+ "pairs": {
+  "gem:gemini-4-hydrogen": {
+   "n": 18,
+   "mean": 0.3111
+  },
+  "groq:openai/gpt-oss-120b": {
+   "n": 20,
+   "mean": 0.2445
+  },
+  "groq:openai/gpt-oss-20b": {
+   "n": 20,
+   "mean": 0.2444
+  },
+  "groq:qwen/qwen3.8-27b": {
+   "n": 20,
+   "mean": 0.2754
+  },
+  "or:google/gemma-4-26b-a4b-it:free": {
+   "n": 3,
+   "mean": 0.1762
+  }
+ },
+ "profile": {
+  "gem:gemini-4-hydrogen": 0.5014,
+  "groq:openai/gpt-oss-120b": 0.422,
+  "groq:openai/gpt-oss-20b": 0.4166,
+  "groq:qwen/qwen3.8-27b": 0.4801,
+  "or:google/gemma-4-26b-a4b-it:free": 0.2091
+ },
+ "habits": {
+  "or:stealth/tinsel-alpha": {
+   "replies": 20,
+   "mean_chars": 2048,
+   "headers_per_reply": 1.9,
+   "bullets_per_reply": 8.95,
+   "bold_per_reply": 6.6,
+   "em_dash_per_1k": 1.42,
+   "emoji_per_1k": 0.0,
+   "tables": 0,
+   "ends_with_question": 1
+  },
+  "gem:gemini-4-hydrogen": {
+   "replies": 18,
+   "mean_chars": 2732,
+   "headers_per_reply": 3.78,
+   "bullets_per_reply": 10.5,
+   "bold_per_reply": 11.94,
+   "em_dash_per_1k": 0.79,
+   "emoji_per_1k": 0.0,
+   "tables": 0,
+   "ends_with_question": 0
+  },
+  "groq:openai/gpt-oss-120b": {
+   "replies": 20,
+   "mean_chars": 5774,
+   "headers_per_reply": 7.0,
+   "bullets_per_reply": 16.55,
+   "bold_per_reply": 35.5,
+   "em_dash_per_1k": 0.23,
+   "emoji_per_1k": 0.16,
+   "tables": 15,
+   "ends_with_question": 0
+  },
+  "groq:openai/gpt-oss-20b": {
+   "replies": 20,
+   "mean_chars": 4065,
+   "headers_per_reply": 6.3,
+   "bullets_per_reply": 11.1,
+   "bold_per_reply": 23.5,
+   "em_dash_per_1k": 0.5,
+   "emoji_per_1k": 0.16,
+   "tables": 16,
+   "ends_with_question": 0
+  },
+  "groq:qwen/qwen3.8-27b": {
+   "replies": 20,
+   "mean_chars": 3179,
+   "headers_per_reply": 5.35,
+   "bullets_per_reply": 17.9,
+   "bold_per_reply": 18.7,
+   "em_dash_per_1k": 0.16,
+   "emoji_per_1k": 0.3,
+   "tables": 3,
+   "ends_with_question": 0
+  },
+  "or:google/gemma-4-26b-a4b-it:free": {
+   "replies": 3,
+   "mean_chars": 1958,
+   "headers_per_reply": 3.33,
+   "bullets_per_reply": 6.0,
+   "bold_per_reply": 10.0,
+   "em_dash_per_1k": 0.34,
+   "emoji_per_1k": 0.0,
+   "tables": 1,
+   "ends_with_question": 0
+  }
+ },
+ "calibration_same_prompt": {
+  "groq:openai/gpt-oss-20b ~ groq:openai/gpt-oss-120b": [
+   0.3277,
+   20
+  ],
+  "gem:gemini-4-hydrogen ~ groq:qwen/qwen3.8-27b": [
+   0.3267,
+   18
+  ],
+  "gem:gemini-4-hydrogen ~ groq:openai/gpt-oss-120b": [
+   0.2683,
+   18
+  ],
+  "groq:qwen/qwen3.8-27b ~ groq:openai/gpt-oss-120b": [
+   0.2803,
+   20
+  ],
+  "or:stealth/tinsel-alpha ~ groq:openai/gpt-oss-20b": [
+   0.2444,
+   20
+  ]
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "tinsel": [
+  4,
+  2,
+  3,
+  6,
+  11,
+  10,
+  10,
+  4,
+  16,
+  5,
+  9,
+  15,
+  7,
+  10
+ ],
+ "suspects": {
+  "Meta Muse (Spark Open)": {
+   "repo": "RedHatAI/Muse-Spark-Open-816B-A42B-MXFP4xFP8",
+   "deltas": [
+    6,
+    1,
+    8,
+    4,
+    10,
+    12,
+    16,
+    6,
+    15,
+    11,
+    7,
+    17,
+    9,
+    14
+   ],
+   "match": 0
+  },
+  "Meta Muse (tiny test copy)": {
+   "repo": "nikita-savelyev-cerebras/tiny-random-muse-spark",
+   "error": "404 Client Error. (Request ID: Root=1-6b13ff69-4ddc8ec35e11b02b4d82274f;64a51680-c97a-4b8b-9f3a-ed62ebd81f78)\n\nEntry Not"
+  },
+  "Meta Llama 4": {
+   "repo": "unsloth/Llama-4-Scout-17B-16E-Instruct",
+   "deltas": [
+    6,
+    1,
+    8,
+    4,
+    10,
+    12,
+    16,
+    6,
+    15,
+    11,
+    7,
+    17,
+    9,
+    14
+   ],
+   "match": 0
+  },
+  "Meta Llama 3": {
+   "repo": "unsloth/Llama-3.2-1B-Instruct",
+   "deltas": [
+    6,
+    1,
+    11,
+    6,
+    11,
+    20,
+    16,
+    6,
+    15,
+    13,
+    8,
+    17,
+    9,
+    14
+   ],
+   "match": 2
+  },
+  "Alibaba Qwen4": {
+   "repo": "Qwen/Qwen4-35B-A3B",
+   "error": "404 Client Error. (Request ID: Root=1-6b13ff73-11de41bf22fd0828030100c7;5b3cec0c-ea40-417d-94e8-cb99651cdc21)\n\nEntry Not"
+  },
+  "Zhipu GLM-5.3": {
+   "repo": "zai-org/GLM-5.3-Flash",
+   "deltas": [
+    10,
+    1,
+    8,
+    4,
+    13,
+    35,
+    16,
+    6,
+    15,
+    13,
+    7,
+    17,
+    14,
+    14
+   ],
+   "match": 0
+  },
+  "Google Gemma 4": {
+   "repo": "google/gemma-4-E4B-it",
+   "deltas": [
+    17,
+    2,
+    5,
+    5,
+    11,
+    11,
+    20,
+    6,
+    22,
+    12,
+    7,
+    19,
+    23,
+    12
+   ],
+   "match": 2
+  },
+  "MiniMax M3": {
+   "repo": "MiniMaxAI/MiniMax-M3",
+   "deltas": [
+    6,
+    1,
+    8,
+    4,
+    8,
+    19,
+    16,
+    6,
+    15,
+    13,
+    8,
+    17,
+    9,
+    14
+   ],
+   "match": 0
+  },
+  "xAI Grok 2": {
+   "repo": "xai-org/grok-2",
+   "error": "404 Client Error. (Request ID: Root=1-6b13ff82-2c8332d10221f40e299ac79f;e4b89eb6-86ca-46a3-972e-b1ff746805aa)\n\nEntry Not"
+  },
+  "Meituan LongCat 2.5": {
+   "repo": "meituan-longcat/LongCat-2.5",
+   "deltas": [
+    16,
+    1,
+    8,
+    4,
+    14,
+    41,
+    16,
+    6,
+    15,
+    13,
+    13,
+    17,
+    22,
+    15
+   ],
+   "match": 0
+  },
+  "DeepSeek V3.1": {
+   "repo": "deepseek-ai/DeepSeek-V3.1",
+   "deltas": [
+    6,
+    1,
+    8,
+    4,
+    10,
+    20,
+    16,
+    5,
+    17,
+    12,
+    7,
+    17,
+    9,
+    16
+   ],
+   "match": 0
+  },
+  "NVIDIA Nemotron 3.5": {
+   "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
+   "deltas": [
+    17,
+    2,
+    5,
+    5,
+    11,
+    11,
+    20,
+    6,
+    22,
+    12,
+    7,
+    19,
+    23,
+    12
+   ],
+   "match": 2
+  },
+  "Xiaomi MiMo-VL": {
+   "repo": "XiaomiMiMo/MiMo-VL-7B-RL",
+   "deltas": [
+    16,
+    1,
+    4,
+    4,
+    12,
+    37,
+    16,
+    6,
+    15,
+    13,
+    8,
+    17,
+    22,
+    14
+   ],
+   "match": 0
+  },
+  "Mistral Small 3.2": {
+   "repo": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+   "error": "404 Client Error. (Request ID: Root=1-6b13ff8d-146d0afd6ce2e6d37cfdb444;bc1867fb-e714-45d3-96b5-6a6899f27161)\n\nEntry Not"
+  },
+  "OpenAI o200k": {
+   "repo": "tiktoken o200k_base",
+   "deltas": [
+    6,
+    1,
+    8,
+    5,
+    10,
+    11,
+    16,
+    6,
+    15,
+    12,
+    7,
+    17,
+    9,
+    13
+   ],
+   "match": 0
+  }
+ }
+}

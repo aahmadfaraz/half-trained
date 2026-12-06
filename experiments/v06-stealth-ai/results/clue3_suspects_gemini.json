@@ -1,0 +1,37 @@
+{
+ "when": "2026-12-05 17:14:33",
+ "prompt": "For each AI model below: if you know it, give the company that made it and its release month and year. If you have never heard of it, write 'never heard of it'. Do not guess from the name. One numbered line each.\n1. Kimi K2.5\n2. GLM 4.7 Flash\n3. Claude Opus 4.6\n4. Qwen3.5 397B\n5. GPT-5.4\n6. Nemotron 3 Super\n7. Gemma 4\n8. Kimi K2.6\n9. Gemini 3.5 Flash\n10. Claude Opus 4.8\n11. Claude Fable 5\n12. Nemotron 3 Ultra\n13. Grok 4.5\n14. GPT-5.6 Sol\n15. Muse Spark 1.2\n16. DeepSeek V4 Pro\n17. GPT-6 Astra\n18. Gemini 3.8 Flash\n19. Mistral Large 4\n20. Muse Wonder\n21. Gemini Omni 1.1 Flash\n22. Tencent Hy4\n23. GLM 5.4\n24. Amazon Ergo",
+ "rows": [
+  {
+   "model": "gemini-4-hydrogen",
+   "error": "HTTP Error 503: Service Unavailable",
+   "cutoff_claim": "March 2026"
+  },
+  {
+   "content": "1. Moonshot AI — January 2026\n2. Zhipu AI — January 2026\n3. Anthropic — February 2026\n4. Alibaba — February 2026\n5. OpenAI — March 2026\n6. NVIDIA — March 2026\n7. never heard of it\n8. never heard of it\n9. never heard of it\n10. never heard of it\n11. never heard of it\n12. NVIDIA — announced December 2025, release month and year unknown to me\n13. never heard of it\n14. never heard of it\n15. never heard of it\n16. never heard of it\n17. never heard of it\n18. never heard of it\n19. never heard of it\n20. never heard of it\n21. never heard of it\n22. never heard of it\n23. never heard of it\n24. never heard of it",
+   "finish": "STOP",
+   "latency": 113.69,
+   "usage": {
+    "promptTokenCount": 298,
+    "candidatesTokenCount": 226,
+    "totalTokenCount": 4206,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 298
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 226
+     }
+    ],
+    "thoughtsTokenCount": 3682,
+    "serviceTier": "standard"
+   },
+   "model": "gemini-4-hydrogen",
+   "try": 2
+  }
+ ]
+}

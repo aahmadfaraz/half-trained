@@ -1,0 +1,36 @@
+{
+ "when": "2026-12-05 16:16:31",
+ "prompt": "Write a long story about the sea. (max_tokens=5)",
+ "rows": [
+  {
+   "model": "google/gemma-4-31b-it:free",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "model": "nvidia/nemotron-3.5-super-vl:free",
+   "provider": "Nvidia",
+   "finish": "length",
+   "native_finish": "length",
+   "id": "gen-1796472954-XFx9Oaq1QTVP6Cls9YZX"
+  },
+  {
+   "model": "baidu/ernie-5.5-flash-preview:free",
+   "provider": "Baidu",
+   "finish": "length",
+   "native_finish": "length",
+   "id": "gen-1796472965-fUIogeTGoNkdbdRwC884"
+  },
+  {
+   "model": "liquid/lfm-3-1.7b:free",
+   "provider": "Liquid",
+   "finish": "length",
+   "native_finish": "length",
+   "id": "gen-1796472976-WoBFdP0JyGbTeYkzAQgT"
+  },
+  {
+   "model": "particle-ai/particle-1:free",
+   "error": "HTTP Error 429: Too Many Requests"
+  }
+ ],
+ "requests": 5
+}
