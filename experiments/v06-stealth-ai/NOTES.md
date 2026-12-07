@@ -59,3 +59,13 @@
 - One thing it does show: Tinsel is further from every other model than they are from each other (its best pair is 0.308)
   and writes the shortest, plainest replies (2,048 chars, 1.9 headers, 0 tables). That fits OpenRouter's "small model for
   high-volume coding and tool-use tasks", not any one maker.
+
+## Tue 8 Dec 2026
+- Clue 3 (memory) on Nemotron 3.5 Super VL (OpenRouter :free; `clue3_suspect_or.py`, `results/clue3_suspects_nemotron.json`):
+  cutoff claim: "I don't have a specific, verifiable knowledge cutoff date". Same 24-model prompt as Tinsel and Gemini, twice:
+  "never heard of it" for 24/24 both times, including NVIDIA's own Nemotron 3 Super (March 2026).
+- Control (`clue3_control_or.py`, `results/clue3_control_nemotron.json`), same instruction, 10 well-known 2024-2025 models:
+  knew 5/5 from GPT-4o (May 2024) to Gemini 2.5 Pro (March 2025), right maker and month; "never heard of it" from
+  Claude Opus 4 (May 2025) on. So it answers honestly; its knowledge simply ends around spring 2025.
+- Tinsel knew 4/4 Jan-Feb 2026 models -> Tinsel's knowledge runs ~11 months later. Tinsel is not this Nemotron model.
+  This doesn't rule out a newer, unreleased NVIDIA model. NVIDIA's published cutoff for Nemotron 3.5: not checked yet.

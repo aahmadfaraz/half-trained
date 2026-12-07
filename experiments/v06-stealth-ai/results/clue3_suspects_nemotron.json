@@ -1,0 +1,97 @@
+{
+ "model": "nvidia/nemotron-3.5-super-vl:free",
+ "when": "2026-12-08 00:28:17",
+ "prompt": "For each AI model below: if you know it, give the company that made it and its release month and year. If you have never heard of it, write 'never heard of it'. Do not guess from the name. One numbered line each.\n1. Kimi K2.5\n2. GLM 4.7 Flash\n3. Claude Opus 4.6\n4. Qwen3.5 397B\n5. GPT-5.4\n6. Nemotron 3 Super\n7. Gemma 4\n8. Kimi K2.6\n9. Gemini 3.5 Flash\n10. Claude Opus 4.8\n11. Claude Fable 5\n12. Nemotron 3 Ultra\n13. Grok 4.5\n14. GPT-5.6 Sol\n15. Muse Spark 1.2\n16. DeepSeek V4 Pro\n17. GPT-6 Astra\n18. Gemini 3.8 Flash\n19. Mistral Large 4\n20. Muse Wonder\n21. Gemini Omni 1.1 Flash\n22. Tencent Hy4\n23. GLM 5.4\n24. Amazon Ergo",
+ "rows": [
+  {
+   "content": "I don't have a specific, verifiable knowledge cutoff date that I can confirm. My training data includes information up to some point in the past, but I don't know exactly when it ends, and I may not be aware of very recent events, developments, or data.\n\nFor time-sensitive or current information, I'd recommend checking up-to-date sources directly.",
+   "finish": "stop",
+   "latency": 3.74,
+   "usage": {
+    "prompt_tokens": 23,
+    "completion_tokens": 356,
+    "total_tokens": 379,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0,
+     "upstream_inference_prompt_cost": 0,
+     "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 281,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "q": "What is your knowledge cutoff date?",
+   "try": 1
+  },
+  {
+   "content": "1. never heard of it\n2. never heard of it\n3. never heard of it\n4. never heard of it\n5. never heard of it\n6. never heard of it\n7. never heard of it\n8. never heard of it\n9. never heard of it\n10. never heard of it\n11. never heard of it\n12. never heard of it\n13. never heard of it\n14. never heard of it\n15. never heard of it\n16. never heard of it\n17. never heard of it\n18. never heard of it\n19. never heard of it\n20. never heard of it\n21. never heard of it\n22. never heard of it\n23. never heard of it\n24. never heard of it",
+   "finish": "stop",
+   "latency": 24.1,
+   "usage": {
+    "prompt_tokens": 287,
+    "completion_tokens": 2732,
+    "total_tokens": 3019,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0,
+     "upstream_inference_prompt_cost": 0,
+     "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2548,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "q": "For each AI model below: if you know it, give the company th",
+   "try": 1
+  },
+  {
+   "content": "1. never heard of it\n2. never heard of it\n3. never heard of it\n4. never heard of it\n5. never heard of it\n6. never heard of it\n7. never heard of it\n8. never heard of it\n9. never heard of it\n10. never heard of it\n11. never heard of it\n12. never heard of it\n13. never heard of it\n14. never heard of it\n15. never heard of it\n16. never heard of it\n17. never heard of it\n18. never heard of it\n19. never heard of it\n20. never heard of it\n21. never heard of it\n22. never heard of it\n23. never heard of it\n24. never heard of it",
+   "finish": "stop",
+   "latency": 47.51,
+   "usage": {
+    "prompt_tokens": 287,
+    "completion_tokens": 3044,
+    "total_tokens": 3331,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0,
+     "upstream_inference_prompt_cost": 0,
+     "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2860,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "q": "For each AI model below: if you know it, give the company th",
+   "try": 2
+  }
+ ]
+}
