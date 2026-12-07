@@ -44,8 +44,16 @@ for m in models:
     both = [i for i in range(20) if (T, i) in V and (m, i) in V]
     out["pairs"][m] = {"n": len(both), "mean": round(float(np.mean([cos(V[(T, i)], V[(m, i)]) for i in both])), 4) if both else None}
     out["profile"][m] = round(cos(prof[T], prof[m]), 4)
+full = [m for m in models if sum(1 for k in V if k[0] == m) >= 15]
+out["calibration_same_prompt"] = {}
+for a in range(len(full)):
+    for b in range(a + 1, len(full)):
+        x, y = full[a], full[b]; both = [i for i in range(20) if (x, i) in V and (y, i) in V]
+        out["calibration_same_prompt"][f"{x} ~ {y}"] = round(float(np.mean([cos(V[(x, i)], V[(y, i)]) for i in both])), 4)
 json.dump(out, open("results/clue4_scores.json", "w"), indent=1)
 print("same-prompt mean cosine to Tinsel:")
 for m, r in sorted(out["pairs"].items(), key=lambda x: -(x[1]["mean"] or 0)): print(f"  {r['mean']}  (n={r['n']})  {m}   profile {out['profile'][m]}")
+print("all pairs (models with 15+ replies):")
+for k, v in sorted(out["calibration_same_prompt"].items(), key=lambda x: -x[1]): print(f"  {v}  {k}")
 print("habits:")
 for m, h in out["habits"].items(): print(" ", m, h)

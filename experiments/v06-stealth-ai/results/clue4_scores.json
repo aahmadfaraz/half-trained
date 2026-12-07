@@ -2,32 +2,37 @@
  "tinsel": "or:stealth/tinsel-alpha",
  "pairs": {
   "gem:gemini-4-hydrogen": {
-   "n": 18,
-   "mean": 0.3111
+   "n": 20,
+   "mean": 0.3049
   },
   "groq:openai/gpt-oss-120b": {
    "n": 20,
-   "mean": 0.2445
+   "mean": 0.2391
   },
   "groq:openai/gpt-oss-20b": {
    "n": 20,
-   "mean": 0.2444
+   "mean": 0.239
   },
   "groq:qwen/qwen3.8-27b": {
    "n": 20,
-   "mean": 0.2754
+   "mean": 0.2703
   },
   "or:google/gemma-4-26b-a4b-it:free": {
    "n": 3,
-   "mean": 0.1762
+   "mean": 0.1732
+  },
+  "or:nvidia/nemotron-3.5-super-vl:free": {
+   "n": 20,
+   "mean": 0.308
   }
  },
  "profile": {
-  "gem:gemini-4-hydrogen": 0.5014,
-  "groq:openai/gpt-oss-120b": 0.422,
-  "groq:openai/gpt-oss-20b": 0.4166,
-  "groq:qwen/qwen3.8-27b": 0.4801,
-  "or:google/gemma-4-26b-a4b-it:free": 0.2091
+  "gem:gemini-4-hydrogen": 0.506,
+  "groq:openai/gpt-oss-120b": 0.4129,
+  "groq:openai/gpt-oss-20b": 0.4073,
+  "groq:qwen/qwen3.8-27b": 0.4721,
+  "or:google/gemma-4-26b-a4b-it:free": 0.2052,
+  "or:nvidia/nemotron-3.5-super-vl:free": 0.4989
  },
  "habits": {
   "or:stealth/tinsel-alpha": {
@@ -42,12 +47,12 @@
    "ends_with_question": 1
   },
   "gem:gemini-4-hydrogen": {
-   "replies": 18,
-   "mean_chars": 2732,
-   "headers_per_reply": 3.78,
-   "bullets_per_reply": 10.5,
-   "bold_per_reply": 11.94,
-   "em_dash_per_1k": 0.79,
+   "replies": 20,
+   "mean_chars": 2774,
+   "headers_per_reply": 3.95,
+   "bullets_per_reply": 10.85,
+   "bold_per_reply": 12.3,
+   "em_dash_per_1k": 0.76,
    "emoji_per_1k": 0.0,
    "tables": 0,
    "ends_with_question": 0
@@ -95,28 +100,34 @@
    "emoji_per_1k": 0.0,
    "tables": 1,
    "ends_with_question": 0
+  },
+  "or:nvidia/nemotron-3.5-super-vl:free": {
+   "replies": 20,
+   "mean_chars": 2843,
+   "headers_per_reply": 4.85,
+   "bullets_per_reply": 12.75,
+   "bold_per_reply": 12.25,
+   "em_dash_per_1k": 0.88,
+   "emoji_per_1k": 0.12,
+   "tables": 6,
+   "ends_with_question": 0
   }
  },
  "calibration_same_prompt": {
-  "groq:openai/gpt-oss-20b ~ groq:openai/gpt-oss-120b": [
-   0.3277,
-   20
-  ],
-  "gem:gemini-4-hydrogen ~ groq:qwen/qwen3.8-27b": [
-   0.3267,
-   18
-  ],
-  "gem:gemini-4-hydrogen ~ groq:openai/gpt-oss-120b": [
-   0.2683,
-   18
-  ],
-  "groq:qwen/qwen3.8-27b ~ groq:openai/gpt-oss-120b": [
-   0.2803,
-   20
-  ],
-  "or:stealth/tinsel-alpha ~ groq:openai/gpt-oss-20b": [
-   0.2444,
-   20
-  ]
+  "or:stealth/tinsel-alpha ~ gem:gemini-4-hydrogen": 0.3049,
+  "or:stealth/tinsel-alpha ~ groq:openai/gpt-oss-120b": 0.2391,
+  "or:stealth/tinsel-alpha ~ groq:openai/gpt-oss-20b": 0.239,
+  "or:stealth/tinsel-alpha ~ groq:qwen/qwen3.8-27b": 0.2703,
+  "or:stealth/tinsel-alpha ~ or:nvidia/nemotron-3.5-super-vl:free": 0.308,
+  "gem:gemini-4-hydrogen ~ groq:openai/gpt-oss-120b": 0.2614,
+  "gem:gemini-4-hydrogen ~ groq:openai/gpt-oss-20b": 0.2472,
+  "gem:gemini-4-hydrogen ~ groq:qwen/qwen3.8-27b": 0.3228,
+  "gem:gemini-4-hydrogen ~ or:nvidia/nemotron-3.5-super-vl:free": 0.3468,
+  "groq:openai/gpt-oss-120b ~ groq:openai/gpt-oss-20b": 0.3233,
+  "groq:openai/gpt-oss-120b ~ groq:qwen/qwen3.8-27b": 0.2751,
+  "groq:openai/gpt-oss-120b ~ or:nvidia/nemotron-3.5-super-vl:free": 0.2886,
+  "groq:openai/gpt-oss-20b ~ groq:qwen/qwen3.8-27b": 0.2747,
+  "groq:openai/gpt-oss-20b ~ or:nvidia/nemotron-3.5-super-vl:free": 0.2744,
+  "groq:qwen/qwen3.8-27b ~ or:nvidia/nemotron-3.5-super-vl:free": 0.3213
  }
 }

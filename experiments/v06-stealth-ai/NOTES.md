@@ -50,3 +50,12 @@
   makers at this size, so this clue is **inconclusive**; Gemini being nearest is not evidence.
   Habits: Tinsel is the shortest and plainest (2,048 chars/reply, 1.9 headers, 6.6 bold, 0 tables) and uses the most
   em dashes (1.42 per 1k chars). Muse: not tested (no free access).
+
+## Mon 7 Dec 2026
+- Clue 4 top-up: Nemotron 3.5 Super VL (OpenRouter :free) 20/20, Gemini 4 Hydrogen now 20/20. Gemma 4 26B: all 17 retries hit 429 (still 3/20). ERNIE 5.5 Flash Preview not run: no free tier ($0).
+- Same-prompt mean cosine to Tinsel: Nemotron 0.308, Gemini 0.305, Qwen 0.270, gpt-oss-120b 0.239, gpt-oss-20b 0.239.
+- All-pairs calibration (now written by clue4_score.py): the closest pair is two unrelated makers, Gemini ~ Nemotron 0.347,
+  above the only true siblings, gpt-oss-120b ~ 20b 0.323. Style n-grams do not separate makers here. Clue 4 stays **inconclusive**.
+- One thing it does show: Tinsel is further from every other model than they are from each other (its best pair is 0.308)
+  and writes the shortest, plainest replies (2,048 chars, 1.9 headers, 0 tables). That fits OpenRouter's "small model for
+  high-volume coding and tool-use tasks", not any one maker.
