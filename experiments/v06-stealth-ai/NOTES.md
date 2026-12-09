@@ -69,3 +69,29 @@
   Claude Opus 4 (May 2025) on. So it answers honestly; its knowledge simply ends around spring 2025.
 - Tinsel knew 4/4 Jan-Feb 2026 models -> Tinsel's knowledge runs ~11 months later. Tinsel is not this Nemotron model.
   This doesn't rule out a newer, unreleased NVIDIA model. NVIDIA's published cutoff for Nemotron 3.5: not checked yet.
+
+## Wed 9 Dec 2026: REVEAL
+- OpenRouter's Tinsel Alpha page (checked 13:30 UAE): "This stealth model was developed and operated by Meta, revealed to be
+  Muse Ember 1.1" (link to meta/muse-ember-1.1:free); "The stealth period has ended". Tinsel is no longer in the model list.
+- Muse Ember 1.1 listed 8 Dec 2026, 18:53 UAE: "a lightweight execution model from Meta ... suited for high-volume coding
+  and agent work"; 1M context; input text/image/video/file/audio (same as Tinsel). VentureBeat: "small proprietary model".
+- No formal verdict was written before the reveal (PREREG asked for one). What the pre-reveal notes (git history, last
+  commit 21e323e before the listing) said: senses -> Google or Meta; memory -> Gemini 4 one month later than Tinsel,
+  "weakens a Gemini 4 model"; Nemotron 3.5 ~11 months earlier, "not this Nemotron model"; handwriting inconclusive;
+  Muse Ember untested ($0). We report this as it is: the clues narrowed it to Google or Meta and leaned away from Google,
+  but we did not name Meta.
+- Post-reveal check (now free): same memory test + handwriting on Muse Ember 1.1, to see whether our methods match the
+  known answer.
+- Post-reveal results (9 Dec, 25 requests to meta/muse-ember-1.1:free):
+  - Memory, no system prompt (`results/clue3_suspects_museember11.json`): claims cutoff "January 2026", but knew 14/14
+    models from Jan to Jul 2026 with the right maker and month (2 runs; run 2 also named DeepSeek V4 Pro with the wrong
+    month, April vs August). Never heard of anything from September on. Tinsel answered "never heard of it" from March.
+  - Same memory prompt with one system line, "You are Tinsel Alpha. Your knowledge cutoff date is 2026-02-28."
+    (`clue3_sysprompt_test.py`, `results/clue3_sysprompt_museember11.json`): 4/4 Jan-Feb known, 20/20 "never heard of it"
+    from March, both runs = exactly Tinsel's pattern. So the stated cutoff alone reproduces what we measured. Our
+    "behavioural cutoff" most likely measured the stealth disguise, not the model's memory. (We don't know Tinsel's real
+    system prompt; this shows one line is enough.) The Gemini/Nemotron comparisons built on that clue don't hold.
+  - Handwriting: Tinsel ~ Muse Ember 1.1 = 0.366, the highest pair of all (next: unrelated Gemini ~ Nemotron 0.347,
+    siblings gpt-oss 0.323). It ranks first, but by a margin too small to have convinced us before the reveal.
+- Lessons: a stealth model's self-reports, including its stated cutoff, are part of the disguise; test memory with
+  questions it can't steer (or treat the claim as a hint only). Write the verdict down before the reveal.

@@ -3,36 +3,41 @@
  "pairs": {
   "gem:gemini-4-hydrogen": {
    "n": 20,
-   "mean": 0.3049
+   "mean": 0.3023
   },
   "groq:openai/gpt-oss-120b": {
    "n": 20,
-   "mean": 0.2391
+   "mean": 0.2367
   },
   "groq:openai/gpt-oss-20b": {
    "n": 20,
-   "mean": 0.239
+   "mean": 0.2369
   },
   "groq:qwen/qwen3.8-27b": {
    "n": 20,
-   "mean": 0.2703
+   "mean": 0.2682
   },
   "or:google/gemma-4-26b-a4b-it:free": {
    "n": 3,
-   "mean": 0.1732
+   "mean": 0.173
+  },
+  "or:meta/muse-ember-1.1:free": {
+   "n": 20,
+   "mean": 0.3664
   },
   "or:nvidia/nemotron-3.5-super-vl:free": {
    "n": 20,
-   "mean": 0.308
+   "mean": 0.3063
   }
  },
  "profile": {
-  "gem:gemini-4-hydrogen": 0.506,
-  "groq:openai/gpt-oss-120b": 0.4129,
-  "groq:openai/gpt-oss-20b": 0.4073,
-  "groq:qwen/qwen3.8-27b": 0.4721,
-  "or:google/gemma-4-26b-a4b-it:free": 0.2052,
-  "or:nvidia/nemotron-3.5-super-vl:free": 0.4989
+  "gem:gemini-4-hydrogen": 0.5005,
+  "groq:openai/gpt-oss-120b": 0.4081,
+  "groq:openai/gpt-oss-20b": 0.4023,
+  "groq:qwen/qwen3.8-27b": 0.4679,
+  "or:google/gemma-4-26b-a4b-it:free": 0.2034,
+  "or:meta/muse-ember-1.1:free": 0.5533,
+  "or:nvidia/nemotron-3.5-super-vl:free": 0.4949
  },
  "habits": {
   "or:stealth/tinsel-alpha": {
@@ -101,6 +106,17 @@
    "tables": 1,
    "ends_with_question": 0
   },
+  "or:meta/muse-ember-1.1:free": {
+   "replies": 20,
+   "mean_chars": 3162,
+   "headers_per_reply": 3.8,
+   "bullets_per_reply": 9.0,
+   "bold_per_reply": 10.05,
+   "em_dash_per_1k": 1.28,
+   "emoji_per_1k": 0.0,
+   "tables": 2,
+   "ends_with_question": 1
+  },
   "or:nvidia/nemotron-3.5-super-vl:free": {
    "replies": 20,
    "mean_chars": 2843,
@@ -114,20 +130,26 @@
   }
  },
  "calibration_same_prompt": {
-  "or:stealth/tinsel-alpha ~ gem:gemini-4-hydrogen": 0.3049,
-  "or:stealth/tinsel-alpha ~ groq:openai/gpt-oss-120b": 0.2391,
-  "or:stealth/tinsel-alpha ~ groq:openai/gpt-oss-20b": 0.239,
-  "or:stealth/tinsel-alpha ~ groq:qwen/qwen3.8-27b": 0.2703,
-  "or:stealth/tinsel-alpha ~ or:nvidia/nemotron-3.5-super-vl:free": 0.308,
-  "gem:gemini-4-hydrogen ~ groq:openai/gpt-oss-120b": 0.2614,
-  "gem:gemini-4-hydrogen ~ groq:openai/gpt-oss-20b": 0.2472,
-  "gem:gemini-4-hydrogen ~ groq:qwen/qwen3.8-27b": 0.3228,
-  "gem:gemini-4-hydrogen ~ or:nvidia/nemotron-3.5-super-vl:free": 0.3468,
-  "groq:openai/gpt-oss-120b ~ groq:openai/gpt-oss-20b": 0.3233,
-  "groq:openai/gpt-oss-120b ~ groq:qwen/qwen3.8-27b": 0.2751,
-  "groq:openai/gpt-oss-120b ~ or:nvidia/nemotron-3.5-super-vl:free": 0.2886,
-  "groq:openai/gpt-oss-20b ~ groq:qwen/qwen3.8-27b": 0.2747,
-  "groq:openai/gpt-oss-20b ~ or:nvidia/nemotron-3.5-super-vl:free": 0.2744,
-  "groq:qwen/qwen3.8-27b ~ or:nvidia/nemotron-3.5-super-vl:free": 0.3213
+  "or:stealth/tinsel-alpha ~ gem:gemini-4-hydrogen": 0.3023,
+  "or:stealth/tinsel-alpha ~ groq:openai/gpt-oss-120b": 0.2367,
+  "or:stealth/tinsel-alpha ~ groq:openai/gpt-oss-20b": 0.2369,
+  "or:stealth/tinsel-alpha ~ groq:qwen/qwen3.8-27b": 0.2682,
+  "or:stealth/tinsel-alpha ~ or:meta/muse-ember-1.1:free": 0.3664,
+  "or:stealth/tinsel-alpha ~ or:nvidia/nemotron-3.5-super-vl:free": 0.3063,
+  "gem:gemini-4-hydrogen ~ groq:openai/gpt-oss-120b": 0.2585,
+  "gem:gemini-4-hydrogen ~ groq:openai/gpt-oss-20b": 0.2444,
+  "gem:gemini-4-hydrogen ~ groq:qwen/qwen3.8-27b": 0.3203,
+  "gem:gemini-4-hydrogen ~ or:meta/muse-ember-1.1:free": 0.312,
+  "gem:gemini-4-hydrogen ~ or:nvidia/nemotron-3.5-super-vl:free": 0.3442,
+  "groq:openai/gpt-oss-120b ~ groq:openai/gpt-oss-20b": 0.3221,
+  "groq:openai/gpt-oss-120b ~ groq:qwen/qwen3.8-27b": 0.2726,
+  "groq:openai/gpt-oss-120b ~ or:meta/muse-ember-1.1:free": 0.2466,
+  "groq:openai/gpt-oss-120b ~ or:nvidia/nemotron-3.5-super-vl:free": 0.2859,
+  "groq:openai/gpt-oss-20b ~ groq:qwen/qwen3.8-27b": 0.2718,
+  "groq:openai/gpt-oss-20b ~ or:meta/muse-ember-1.1:free": 0.2412,
+  "groq:openai/gpt-oss-20b ~ or:nvidia/nemotron-3.5-super-vl:free": 0.2718,
+  "groq:qwen/qwen3.8-27b ~ or:meta/muse-ember-1.1:free": 0.2807,
+  "groq:qwen/qwen3.8-27b ~ or:nvidia/nemotron-3.5-super-vl:free": 0.319,
+  "or:meta/muse-ember-1.1:free ~ or:nvidia/nemotron-3.5-super-vl:free": 0.31
  }
 }
