@@ -95,3 +95,7 @@
     siblings gpt-oss 0.323). It ranks first, but by a margin too small to have convinced us before the reveal.
 - Lessons: a stealth model's self-reports, including its stated cutoff, are part of the disguise; test memory with
   questions it can't steer (or treat the claim as a hint only). Write the verdict down before the reveal.
+- Correction (9 Dec, while scripting): clue 1's best match was **2/14** (Meta Llama 3, Google Gemma 4, NVIDIA Nemotron 3.5), as saved in
+  `results/clue1_suspects.json` and re-run today from the cached tokenizer files (same numbers). The "3/14: Qwen4 compat" line above is not
+  backed by any saved result: the Qwen4 tokenizer could not be downloaded (as for Grok 2, Mistral Small 3.2 and the tiny Muse copy).
+  Tokenizers compared: 11 files from 9 companies.
