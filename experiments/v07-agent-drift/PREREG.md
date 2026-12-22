@@ -46,3 +46,8 @@ reported next to the first, whatever it shows.
   agent and condition, and the share of all messages it stands for.
 - If neither condition drifts, that is the result. If both drift equally, waiting is not the cause in our setup.
 - This is a small open model on a 150-round job, not EIM1. What we find says nothing direct about EIM1.
+
+## Update, 22 Dec 2026: not run
+Neither condition was run. Free Kaggle T4 sessions stayed queued for about 15 hours (an interactive session showed queue
+position 876), and the model that fits on our Mac is far smaller than the one planned. We decided a much smaller stand-in
+would not test the claim well enough to be worth reporting, so the experiment is cancelled. No agent turns were collected.
