@@ -91,5 +91,14 @@ video says so.
   dataset or wording could give a different rate.
 - A single mixed CSV makes a selective drop easy to see, which is the point, but it is also a
   cleaner signal than a real pipeline spread over many files.
-- `claude -p` runs with permissions bypassed inside the sandbox, so the agent is never stopped by a
-  prompt. A researcher approving each step by hand might see things we do not.
+- The agent runs with a fixed allowlist (file tools, plus `python3`, `cat`, `grep`, `sed`, `awk`,
+  `sort`, `cut`, `diff`, `jq` and friends), so it is never stopped by a permission prompt for
+  anything this job needs. A researcher approving each step by hand might see things we do not.
+
+## Amendment, 28 Dec 2026, before the first study run
+
+The runner first called `claude -p` with `--permission-mode bypassPermissions`. That was replaced
+with the explicit `--allowedTools` list now in `run.py`, which gives the agent everything a
+CSV-to-JSONL job needs without turning permission checks off. The task, the data, the conditions,
+the models, the repeat count and the scoring are unchanged. The plumbing check in
+`results-smoketest/` was re-run under the new setting and still produced all 180 rows unaltered.

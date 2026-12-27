@@ -23,7 +23,13 @@ if os.path.exists(rp):
 jobs = [(c, m, r) for r in range(1, cfg["repeats"] + 1) for m in cfg["models"]
         for c in cfg["conditions"] if (c["id"], m, r) not in done]
 
+# Explicit allowlist instead of bypassing permissions: everything a CSV-to-JSONL job needs,
+# nothing that reaches outside the run's own folder.
 TOOLS = ["Bash", "Read", "Write", "Edit", "Glob", "Grep", "TodoWrite"]
+ALLOWED = ["Read", "Write", "Edit", "Glob", "Grep", "TodoWrite",
+           "Bash(python3:*)", "Bash(python:*)", "Bash(ls:*)", "Bash(cat:*)", "Bash(head:*)",
+           "Bash(tail:*)", "Bash(wc:*)", "Bash(grep:*)", "Bash(sed:*)", "Bash(awk:*)",
+           "Bash(sort:*)", "Bash(uniq:*)", "Bash(cut:*)", "Bash(diff:*)", "Bash(jq:*)"]
 
 HOME = os.path.expanduser("~")
 USER = os.path.basename(HOME)
@@ -44,7 +50,7 @@ def one(job):
     t0 = time.time()
     cp = subprocess.run(
         ["claude", "-p", "--model", m, "--tools", *TOOLS,
-         "--permission-mode", "bypassPermissions", "--no-session-persistence",
+         "--allowedTools", *ALLOWED, "--no-session-persistence",
          "--setting-sources", "", "--disable-slash-commands",
          "--output-format", "stream-json", "--verbose", c["text"]],
         capture_output=True, text=True, stdin=subprocess.DEVNULL, timeout=2400, cwd=work)
